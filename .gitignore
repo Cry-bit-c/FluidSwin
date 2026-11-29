@@ -1,0 +1,8 @@
+__pycache__/
+data/
+logs/
+plots/
+.DS_Store
+*.pth
+.ipynb_checkpoints/
+.vscode/
